@@ -1,0 +1,75 @@
+*
+{
+margin: 0;
+padding: 0;
+}.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.services {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  font-size: 1.3rem;
+  color: white;
+}
+h2 {
+  text-transform: capitalize;
+  font-size: 30px;
+}
+body {
+  font-family: sans-serif;
+  background-color: black;
+  color: cyan;
+}
+.icon {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .services {
+    display: none;
+  }
+  .icon {
+    display: block;
+  }
+}
+.hey {
+  color: cyan;
+  font-size: 1.8rem;
+  padding: 1.5rem;
+}
+.name-1 {
+  color: white;
+  font-size: 3rem;
+}
+p {
+  color: white;
+  width: 90%;
+  text-align: center;
+  margin: auto;
+
+  font-size: 20px;
+  padding: 1.5rem;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.hero-section {
+  text-align: center;
+  width: 60vh;
+  margin: auto;
+}
+.insta {
+  display: flex;
+
+  flex-direction: row;
+  margin: 1.5rem auto;
+  font-size: 30px;
+}
+h3{
+    padding-top: 1.5rem;
+}
+.down-section {
+  display: flex;
+  margin:auto
+}
